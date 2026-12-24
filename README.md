@@ -24,3 +24,7 @@ Site inspection only in Dubai (rank utility, not observed demand); monitoring pr
 Published parent source: [WEVJ companion repository](https://github.com/shaikhamalkawi-ux/WEVJ-Dubai-EV-Charging-Siting-Reproducibility), [Zenodo DOI](https://doi.org/10.5281/zenodo.22713999).
 
 Original new code CC0; data retain their source terms. R01 is a draft, not an accepted paper or registered DOI. Proposed manuscript authorship requires author confirmation.
+
+## Public interactive application
+
+[Open EV Inspection Portfolio Explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/). Live application verified 25 December 2026: Dubai and Palo Alto temporal-holdout views. R01 generated 81 split-level summaries and 2,484 scenario-method results; 12 exhaustive toy cases and the infeasible-budget check passed. Results include negative holdout outcomes.
