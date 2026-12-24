@@ -1,0 +1,10 @@
+{
+  "summary_rows": 402,
+  "scenario_rows": 6786,
+  "portfolio_rows": 1320,
+  "directional_certificate_rows": 1410,
+  "configurations": 73,
+  "max_solver_gap": 1.0000000000287557e-06,
+  "minimum_certificate_slack": -1.1102230246251563e-16,
+  "all_checks": "PASS"
+}

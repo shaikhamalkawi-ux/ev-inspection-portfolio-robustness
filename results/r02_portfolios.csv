@@ -1,0 +1,1321 @@
+dataset,fold,budget,cap,method,candidate,group
+Dubai,log rank,5,1,nominal,S1421,124
+Dubai,log rank,5,1,nominal,S208,123
+Dubai,log rank,5,1,nominal,S1241,118
+Dubai,log rank,5,1,nominal,S3559,119
+Dubai,log rank,5,1,nominal,S1725,316
+Dubai,log rank,5,1,family_mean,S1421,124
+Dubai,log rank,5,1,family_mean,S208,123
+Dubai,log rank,5,1,family_mean,S1241,118
+Dubai,log rank,5,1,family_mean,S3559,119
+Dubai,log rank,5,1,family_mean,S1725,316
+Dubai,log rank,5,1,maximin,S121,316
+Dubai,log rank,5,1,maximin,S1240,118
+Dubai,log rank,5,1,maximin,S1421,124
+Dubai,log rank,5,1,maximin,S208,123
+Dubai,log rank,5,1,maximin,S3559,119
+Dubai,log rank,5,3,nominal,S1421,124
+Dubai,log rank,5,3,nominal,S3473,124
+Dubai,log rank,5,3,nominal,S493,124
+Dubai,log rank,5,3,nominal,S208,123
+Dubai,log rank,5,3,nominal,S1304,123
+Dubai,log rank,5,3,family_mean,S1421,124
+Dubai,log rank,5,3,family_mean,S3473,124
+Dubai,log rank,5,3,family_mean,S493,124
+Dubai,log rank,5,3,family_mean,S208,123
+Dubai,log rank,5,3,family_mean,S1304,123
+Dubai,log rank,5,3,maximin,S1304,123
+Dubai,log rank,5,3,maximin,S1421,124
+Dubai,log rank,5,3,maximin,S208,123
+Dubai,log rank,5,3,maximin,S3473,124
+Dubai,log rank,5,3,maximin,S493,124
+Dubai,log rank,5,5,nominal,S1421,124
+Dubai,log rank,5,5,nominal,S3473,124
+Dubai,log rank,5,5,nominal,S493,124
+Dubai,log rank,5,5,nominal,S3498,124
+Dubai,log rank,5,5,nominal,S3457,124
+Dubai,log rank,5,5,family_mean,S1421,124
+Dubai,log rank,5,5,family_mean,S3473,124
+Dubai,log rank,5,5,family_mean,S493,124
+Dubai,log rank,5,5,family_mean,S3498,124
+Dubai,log rank,5,5,family_mean,S3457,124
+Dubai,log rank,5,5,maximin,S1421,124
+Dubai,log rank,5,5,maximin,S3457,124
+Dubai,log rank,5,5,maximin,S3473,124
+Dubai,log rank,5,5,maximin,S3498,124
+Dubai,log rank,5,5,maximin,S493,124
+Dubai,log rank,10,1,nominal,S1421,124
+Dubai,log rank,10,1,nominal,S208,123
+Dubai,log rank,10,1,nominal,S1241,118
+Dubai,log rank,10,1,nominal,S3559,119
+Dubai,log rank,10,1,nominal,S1725,316
+Dubai,log rank,10,1,nominal,S468,312
+Dubai,log rank,10,1,nominal,S1588,317
+Dubai,log rank,10,1,nominal,S4286,125
+Dubai,log rank,10,1,nominal,S4513,129
+Dubai,log rank,10,1,nominal,S1423,313
+Dubai,log rank,10,1,family_mean,S1421,124
+Dubai,log rank,10,1,family_mean,S208,123
+Dubai,log rank,10,1,family_mean,S1241,118
+Dubai,log rank,10,1,family_mean,S3559,119
+Dubai,log rank,10,1,family_mean,S1725,316
+Dubai,log rank,10,1,family_mean,S468,312
+Dubai,log rank,10,1,family_mean,S1588,317
+Dubai,log rank,10,1,family_mean,S4286,125
+Dubai,log rank,10,1,family_mean,S4513,129
+Dubai,log rank,10,1,family_mean,S1423,313
+Dubai,log rank,10,1,maximin,S121,316
+Dubai,log rank,10,1,maximin,S1241,118
+Dubai,log rank,10,1,maximin,S1421,124
+Dubai,log rank,10,1,maximin,S1423,313
+Dubai,log rank,10,1,maximin,S1588,317
+Dubai,log rank,10,1,maximin,S208,123
+Dubai,log rank,10,1,maximin,S210,125
+Dubai,log rank,10,1,maximin,S3559,119
+Dubai,log rank,10,1,maximin,S4513,129
+Dubai,log rank,10,1,maximin,S468,312
+Dubai,log rank,10,3,nominal,S1421,124
+Dubai,log rank,10,3,nominal,S3473,124
+Dubai,log rank,10,3,nominal,S493,124
+Dubai,log rank,10,3,nominal,S208,123
+Dubai,log rank,10,3,nominal,S1304,123
+Dubai,log rank,10,3,nominal,S3471,123
+Dubai,log rank,10,3,nominal,S1241,118
+Dubai,log rank,10,3,nominal,S1240,118
+Dubai,log rank,10,3,nominal,S3613,118
+Dubai,log rank,10,3,nominal,S3559,119
+Dubai,log rank,10,3,family_mean,S1421,124
+Dubai,log rank,10,3,family_mean,S3473,124
+Dubai,log rank,10,3,family_mean,S493,124
+Dubai,log rank,10,3,family_mean,S208,123
+Dubai,log rank,10,3,family_mean,S1304,123
+Dubai,log rank,10,3,family_mean,S3471,123
+Dubai,log rank,10,3,family_mean,S1241,118
+Dubai,log rank,10,3,family_mean,S1240,118
+Dubai,log rank,10,3,family_mean,S3613,118
+Dubai,log rank,10,3,family_mean,S3559,119
+Dubai,log rank,10,3,maximin,S1240,118
+Dubai,log rank,10,3,maximin,S1241,118
+Dubai,log rank,10,3,maximin,S1304,123
+Dubai,log rank,10,3,maximin,S1421,124
+Dubai,log rank,10,3,maximin,S208,123
+Dubai,log rank,10,3,maximin,S3471,123
+Dubai,log rank,10,3,maximin,S3473,124
+Dubai,log rank,10,3,maximin,S3559,119
+Dubai,log rank,10,3,maximin,S3613,118
+Dubai,log rank,10,3,maximin,S493,124
+Dubai,log rank,10,10,nominal,S1421,124
+Dubai,log rank,10,10,nominal,S3473,124
+Dubai,log rank,10,10,nominal,S493,124
+Dubai,log rank,10,10,nominal,S3498,124
+Dubai,log rank,10,10,nominal,S3457,124
+Dubai,log rank,10,10,nominal,S3472,124
+Dubai,log rank,10,10,nominal,S3451,124
+Dubai,log rank,10,10,nominal,S3496,124
+Dubai,log rank,10,10,nominal,S282,124
+Dubai,log rank,10,10,nominal,S283,124
+Dubai,log rank,10,10,family_mean,S1421,124
+Dubai,log rank,10,10,family_mean,S3473,124
+Dubai,log rank,10,10,family_mean,S493,124
+Dubai,log rank,10,10,family_mean,S3498,124
+Dubai,log rank,10,10,family_mean,S3457,124
+Dubai,log rank,10,10,family_mean,S3472,124
+Dubai,log rank,10,10,family_mean,S3451,124
+Dubai,log rank,10,10,family_mean,S3496,124
+Dubai,log rank,10,10,family_mean,S282,124
+Dubai,log rank,10,10,family_mean,S283,124
+Dubai,log rank,10,10,maximin,S1421,124
+Dubai,log rank,10,10,maximin,S282,124
+Dubai,log rank,10,10,maximin,S3451,124
+Dubai,log rank,10,10,maximin,S3457,124
+Dubai,log rank,10,10,maximin,S3472,124
+Dubai,log rank,10,10,maximin,S3473,124
+Dubai,log rank,10,10,maximin,S3474,124
+Dubai,log rank,10,10,maximin,S3496,124
+Dubai,log rank,10,10,maximin,S3498,124
+Dubai,log rank,10,10,maximin,S493,124
+Dubai,log rank,15,1,nominal,S1421,124
+Dubai,log rank,15,1,nominal,S208,123
+Dubai,log rank,15,1,nominal,S1241,118
+Dubai,log rank,15,1,nominal,S3559,119
+Dubai,log rank,15,1,nominal,S1725,316
+Dubai,log rank,15,1,nominal,S468,312
+Dubai,log rank,15,1,nominal,S1588,317
+Dubai,log rank,15,1,nominal,S4286,125
+Dubai,log rank,15,1,nominal,S4513,129
+Dubai,log rank,15,1,nominal,S1423,313
+Dubai,log rank,15,1,nominal,S823,117
+Dubai,log rank,15,1,nominal,S4540,128
+Dubai,log rank,15,1,nominal,S012,115
+Dubai,log rank,15,1,nominal,S1119,112
+Dubai,log rank,15,1,nominal,S067,114
+Dubai,log rank,15,1,family_mean,S1421,124
+Dubai,log rank,15,1,family_mean,S208,123
+Dubai,log rank,15,1,family_mean,S1241,118
+Dubai,log rank,15,1,family_mean,S3559,119
+Dubai,log rank,15,1,family_mean,S1725,316
+Dubai,log rank,15,1,family_mean,S468,312
+Dubai,log rank,15,1,family_mean,S1588,317
+Dubai,log rank,15,1,family_mean,S4286,125
+Dubai,log rank,15,1,family_mean,S4513,129
+Dubai,log rank,15,1,family_mean,S1423,313
+Dubai,log rank,15,1,family_mean,S4540,128
+Dubai,log rank,15,1,family_mean,S823,117
+Dubai,log rank,15,1,family_mean,S012,115
+Dubai,log rank,15,1,family_mean,S1119,112
+Dubai,log rank,15,1,family_mean,S067,114
+Dubai,log rank,15,1,maximin,S012,115
+Dubai,log rank,15,1,maximin,S067,114
+Dubai,log rank,15,1,maximin,S1119,112
+Dubai,log rank,15,1,maximin,S121,316
+Dubai,log rank,15,1,maximin,S1240,118
+Dubai,log rank,15,1,maximin,S1421,124
+Dubai,log rank,15,1,maximin,S1423,313
+Dubai,log rank,15,1,maximin,S1588,317
+Dubai,log rank,15,1,maximin,S208,123
+Dubai,log rank,15,1,maximin,S210,125
+Dubai,log rank,15,1,maximin,S3559,119
+Dubai,log rank,15,1,maximin,S4513,129
+Dubai,log rank,15,1,maximin,S4540,128
+Dubai,log rank,15,1,maximin,S468,312
+Dubai,log rank,15,1,maximin,S823,117
+Dubai,log rank,15,3,nominal,S1421,124
+Dubai,log rank,15,3,nominal,S3473,124
+Dubai,log rank,15,3,nominal,S493,124
+Dubai,log rank,15,3,nominal,S208,123
+Dubai,log rank,15,3,nominal,S1304,123
+Dubai,log rank,15,3,nominal,S3471,123
+Dubai,log rank,15,3,nominal,S1241,118
+Dubai,log rank,15,3,nominal,S1240,118
+Dubai,log rank,15,3,nominal,S3613,118
+Dubai,log rank,15,3,nominal,S3559,119
+Dubai,log rank,15,3,nominal,S294,119
+Dubai,log rank,15,3,nominal,S3560,119
+Dubai,log rank,15,3,nominal,S1725,316
+Dubai,log rank,15,3,nominal,S121,316
+Dubai,log rank,15,3,nominal,S468,312
+Dubai,log rank,15,3,family_mean,S1421,124
+Dubai,log rank,15,3,family_mean,S3473,124
+Dubai,log rank,15,3,family_mean,S493,124
+Dubai,log rank,15,3,family_mean,S208,123
+Dubai,log rank,15,3,family_mean,S1304,123
+Dubai,log rank,15,3,family_mean,S3471,123
+Dubai,log rank,15,3,family_mean,S1241,118
+Dubai,log rank,15,3,family_mean,S1240,118
+Dubai,log rank,15,3,family_mean,S3613,118
+Dubai,log rank,15,3,family_mean,S3559,119
+Dubai,log rank,15,3,family_mean,S294,119
+Dubai,log rank,15,3,family_mean,S3560,119
+Dubai,log rank,15,3,family_mean,S1725,316
+Dubai,log rank,15,3,family_mean,S121,316
+Dubai,log rank,15,3,family_mean,S468,312
+Dubai,log rank,15,3,maximin,S1240,118
+Dubai,log rank,15,3,maximin,S1241,118
+Dubai,log rank,15,3,maximin,S1304,123
+Dubai,log rank,15,3,maximin,S1421,124
+Dubai,log rank,15,3,maximin,S1722,316
+Dubai,log rank,15,3,maximin,S1725,316
+Dubai,log rank,15,3,maximin,S208,123
+Dubai,log rank,15,3,maximin,S294,119
+Dubai,log rank,15,3,maximin,S3379,312
+Dubai,log rank,15,3,maximin,S3471,123
+Dubai,log rank,15,3,maximin,S3473,124
+Dubai,log rank,15,3,maximin,S3559,119
+Dubai,log rank,15,3,maximin,S3560,119
+Dubai,log rank,15,3,maximin,S3613,118
+Dubai,log rank,15,3,maximin,S493,124
+Dubai,log rank,15,15,nominal,S1421,124
+Dubai,log rank,15,15,nominal,S3473,124
+Dubai,log rank,15,15,nominal,S493,124
+Dubai,log rank,15,15,nominal,S3498,124
+Dubai,log rank,15,15,nominal,S3457,124
+Dubai,log rank,15,15,nominal,S3472,124
+Dubai,log rank,15,15,nominal,S3451,124
+Dubai,log rank,15,15,nominal,S3496,124
+Dubai,log rank,15,15,nominal,S282,124
+Dubai,log rank,15,15,nominal,S283,124
+Dubai,log rank,15,15,nominal,S3474,124
+Dubai,log rank,15,15,nominal,S281,124
+Dubai,log rank,15,15,nominal,S5133,124
+Dubai,log rank,15,15,nominal,S3497,124
+Dubai,log rank,15,15,nominal,S6663,124
+Dubai,log rank,15,15,family_mean,S1421,124
+Dubai,log rank,15,15,family_mean,S3473,124
+Dubai,log rank,15,15,family_mean,S493,124
+Dubai,log rank,15,15,family_mean,S3498,124
+Dubai,log rank,15,15,family_mean,S3457,124
+Dubai,log rank,15,15,family_mean,S3472,124
+Dubai,log rank,15,15,family_mean,S3451,124
+Dubai,log rank,15,15,family_mean,S3496,124
+Dubai,log rank,15,15,family_mean,S282,124
+Dubai,log rank,15,15,family_mean,S283,124
+Dubai,log rank,15,15,family_mean,S3474,124
+Dubai,log rank,15,15,family_mean,S281,124
+Dubai,log rank,15,15,family_mean,S5133,124
+Dubai,log rank,15,15,family_mean,S3497,124
+Dubai,log rank,15,15,family_mean,S6663,124
+Dubai,log rank,15,15,maximin,S1421,124
+Dubai,log rank,15,15,maximin,S281,124
+Dubai,log rank,15,15,maximin,S282,124
+Dubai,log rank,15,15,maximin,S283,124
+Dubai,log rank,15,15,maximin,S3451,124
+Dubai,log rank,15,15,maximin,S3457,124
+Dubai,log rank,15,15,maximin,S3472,124
+Dubai,log rank,15,15,maximin,S3473,124
+Dubai,log rank,15,15,maximin,S3474,124
+Dubai,log rank,15,15,maximin,S3475,124
+Dubai,log rank,15,15,maximin,S3496,124
+Dubai,log rank,15,15,maximin,S3498,124
+Dubai,log rank,15,15,maximin,S493,124
+Dubai,log rank,15,15,maximin,S5133,124
+Dubai,log rank,15,15,maximin,S6663,124
+Dubai,reciprocal rank,10,1,nominal,S1421,124
+Dubai,reciprocal rank,10,1,nominal,S208,123
+Dubai,reciprocal rank,10,1,nominal,S1241,118
+Dubai,reciprocal rank,10,1,nominal,S3559,119
+Dubai,reciprocal rank,10,1,nominal,S1725,316
+Dubai,reciprocal rank,10,1,nominal,S468,312
+Dubai,reciprocal rank,10,1,nominal,S1588,317
+Dubai,reciprocal rank,10,1,nominal,S4286,125
+Dubai,reciprocal rank,10,1,nominal,S4513,129
+Dubai,reciprocal rank,10,1,nominal,S1423,313
+Dubai,reciprocal rank,10,1,family_mean,S1421,124
+Dubai,reciprocal rank,10,1,family_mean,S208,123
+Dubai,reciprocal rank,10,1,family_mean,S1241,118
+Dubai,reciprocal rank,10,1,family_mean,S3559,119
+Dubai,reciprocal rank,10,1,family_mean,S1725,316
+Dubai,reciprocal rank,10,1,family_mean,S468,312
+Dubai,reciprocal rank,10,1,family_mean,S1588,317
+Dubai,reciprocal rank,10,1,family_mean,S4286,125
+Dubai,reciprocal rank,10,1,family_mean,S4513,129
+Dubai,reciprocal rank,10,1,family_mean,S1423,313
+Dubai,reciprocal rank,10,1,maximin,S121,316
+Dubai,reciprocal rank,10,1,maximin,S1240,118
+Dubai,reciprocal rank,10,1,maximin,S1421,124
+Dubai,reciprocal rank,10,1,maximin,S1423,313
+Dubai,reciprocal rank,10,1,maximin,S1588,317
+Dubai,reciprocal rank,10,1,maximin,S208,123
+Dubai,reciprocal rank,10,1,maximin,S210,125
+Dubai,reciprocal rank,10,1,maximin,S3559,119
+Dubai,reciprocal rank,10,1,maximin,S4513,129
+Dubai,reciprocal rank,10,1,maximin,S468,312
+Dubai,reciprocal rank,10,3,nominal,S1421,124
+Dubai,reciprocal rank,10,3,nominal,S3473,124
+Dubai,reciprocal rank,10,3,nominal,S493,124
+Dubai,reciprocal rank,10,3,nominal,S208,123
+Dubai,reciprocal rank,10,3,nominal,S1304,123
+Dubai,reciprocal rank,10,3,nominal,S3471,123
+Dubai,reciprocal rank,10,3,nominal,S1241,118
+Dubai,reciprocal rank,10,3,nominal,S1240,118
+Dubai,reciprocal rank,10,3,nominal,S3613,118
+Dubai,reciprocal rank,10,3,nominal,S3559,119
+Dubai,reciprocal rank,10,3,family_mean,S1421,124
+Dubai,reciprocal rank,10,3,family_mean,S3473,124
+Dubai,reciprocal rank,10,3,family_mean,S493,124
+Dubai,reciprocal rank,10,3,family_mean,S208,123
+Dubai,reciprocal rank,10,3,family_mean,S1304,123
+Dubai,reciprocal rank,10,3,family_mean,S3471,123
+Dubai,reciprocal rank,10,3,family_mean,S1241,118
+Dubai,reciprocal rank,10,3,family_mean,S1240,118
+Dubai,reciprocal rank,10,3,family_mean,S3613,118
+Dubai,reciprocal rank,10,3,family_mean,S3559,119
+Dubai,reciprocal rank,10,3,maximin,S1240,118
+Dubai,reciprocal rank,10,3,maximin,S1241,118
+Dubai,reciprocal rank,10,3,maximin,S1304,123
+Dubai,reciprocal rank,10,3,maximin,S1421,124
+Dubai,reciprocal rank,10,3,maximin,S208,123
+Dubai,reciprocal rank,10,3,maximin,S3471,123
+Dubai,reciprocal rank,10,3,maximin,S3473,124
+Dubai,reciprocal rank,10,3,maximin,S3559,119
+Dubai,reciprocal rank,10,3,maximin,S3613,118
+Dubai,reciprocal rank,10,3,maximin,S493,124
+Dubai,reciprocal rank,10,10,nominal,S1421,124
+Dubai,reciprocal rank,10,10,nominal,S3473,124
+Dubai,reciprocal rank,10,10,nominal,S493,124
+Dubai,reciprocal rank,10,10,nominal,S3498,124
+Dubai,reciprocal rank,10,10,nominal,S3457,124
+Dubai,reciprocal rank,10,10,nominal,S3472,124
+Dubai,reciprocal rank,10,10,nominal,S3451,124
+Dubai,reciprocal rank,10,10,nominal,S3496,124
+Dubai,reciprocal rank,10,10,nominal,S282,124
+Dubai,reciprocal rank,10,10,nominal,S283,124
+Dubai,reciprocal rank,10,10,family_mean,S1421,124
+Dubai,reciprocal rank,10,10,family_mean,S3473,124
+Dubai,reciprocal rank,10,10,family_mean,S493,124
+Dubai,reciprocal rank,10,10,family_mean,S3498,124
+Dubai,reciprocal rank,10,10,family_mean,S3457,124
+Dubai,reciprocal rank,10,10,family_mean,S3472,124
+Dubai,reciprocal rank,10,10,family_mean,S3451,124
+Dubai,reciprocal rank,10,10,family_mean,S3496,124
+Dubai,reciprocal rank,10,10,family_mean,S282,124
+Dubai,reciprocal rank,10,10,family_mean,S283,124
+Dubai,reciprocal rank,10,10,maximin,S1421,124
+Dubai,reciprocal rank,10,10,maximin,S282,124
+Dubai,reciprocal rank,10,10,maximin,S3451,124
+Dubai,reciprocal rank,10,10,maximin,S3457,124
+Dubai,reciprocal rank,10,10,maximin,S3472,124
+Dubai,reciprocal rank,10,10,maximin,S3473,124
+Dubai,reciprocal rank,10,10,maximin,S3474,124
+Dubai,reciprocal rank,10,10,maximin,S3496,124
+Dubai,reciprocal rank,10,10,maximin,S3498,124
+Dubai,reciprocal rank,10,10,maximin,S493,124
+Palo Alto,2018 holdout,3,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,1,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,1,nominal,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,1,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,3,1,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,1,maximin,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,1,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,3,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,2,nominal,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,2,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,3,2,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,2,maximin,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,2,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,3,3,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,3,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,3,nominal,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,3,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,3,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,3,3,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,3,maximin,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,3,3,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,3,3,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,5,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,1,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,1,nominal,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,1,nominal,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,5,1,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,5,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,1,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,5,1,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,1,family_mean,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,1,family_mean,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,5,1,maximin,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,1,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,5,1,maximin,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,5,1,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,nominal,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,nominal,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,nominal,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,2,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,5,2,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,family_mean,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,family_mean,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,maximin,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,maximin,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,2,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,5,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,5,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,nominal,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,nominal,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,nominal,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,5,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,5,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,5,5,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,family_mean,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,family_mean,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,maximin,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,maximin,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,5,5,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,5,5,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,5,5,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,nominal,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,nominal,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,nominal,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,2,nominal,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,2,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,8,2,nominal,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,2,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,8,2,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,family_mean,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,family_mean,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,family_mean,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,2,family_mean,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,2,family_mean,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,2,maximin,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,maximin,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,2,maximin,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,2,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,8,2,maximin,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,2,maximin,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,8,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,nominal,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,nominal,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,nominal,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,8,nominal,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,8,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,8,8,nominal,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,8,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,8,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,8,8,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,family_mean,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,family_mean,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,family_mean,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,8,family_mean,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,8,family_mean,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,8,maximin,PALO ALTO CA / CAMBRIDGE #1,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,maximin,PALO ALTO CA / CAMBRIDGE #2,400 CAMBRIDGE AVE
+Palo Alto,2018 holdout,8,8,maximin,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,8,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2018 holdout,8,8,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2018 holdout,8,8,maximin,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,8,maximin,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2018 holdout,8,8,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,1,nominal,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,1,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,1,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,1,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,1,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,1,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,2,nominal,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,2,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,2,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,2,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,3,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,3,nominal,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,3,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,3,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,3,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,3,3,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,3,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,3,3,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,3,3,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,1,nominal,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,1,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,1,nominal,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,5,1,nominal,PALO ALTO CA / BRYANT #3,445 BRYANT ST
+Palo Alto,2019 holdout,5,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,1,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,1,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,1,family_mean,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,5,1,family_mean,PALO ALTO CA / RINCONADA LIB 3,1213 NEWELL RD
+Palo Alto,2019 holdout,5,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,1,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,1,maximin,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,5,1,maximin,PALO ALTO CA / RINCONADA LIB 3,1213 NEWELL RD
+Palo Alto,2019 holdout,5,1,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,2,nominal,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,2,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,5,2,nominal,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,2,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,2,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,2,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,5,2,family_mean,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,2,maximin,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,2,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,5,2,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,5,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,5,nominal,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,5,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,5,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,5,5,nominal,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,5,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,5,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,5,5,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,5,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,5,5,family_mean,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,5,maximin,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,5,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,5,5,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,5,5,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,5,5,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,8,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,2,nominal,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,8,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,8,2,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,8,2,nominal,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,2,nominal,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,2,nominal,PALO ALTO CA / MPL #4,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,2,nominal,PALO ALTO CA / BRYANT #3,445 BRYANT ST
+Palo Alto,2019 holdout,8,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,2,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,8,2,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,8,2,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,8,2,family_mean,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,2,family_mean,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,2,family_mean,PALO ALTO CA / MPL #4,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,2,family_mean,PALO ALTO CA / RINCONADA LIB 3,1213 NEWELL RD
+Palo Alto,2019 holdout,8,2,maximin,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,2,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,8,2,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,8,2,maximin,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,2,maximin,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,2,maximin,PALO ALTO CA / RINCONADA LIB 3,1213 NEWELL RD
+Palo Alto,2019 holdout,8,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,8,8,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,8,nominal,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,8,8,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,8,8,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,8,8,nominal,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,8,nominal,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,nominal,PALO ALTO CA / MPL #4,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,nominal,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,8,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2019 holdout,8,8,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,8,8,family_mean,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,8,8,family_mean,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,8,family_mean,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,family_mean,PALO ALTO CA / MPL #4,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,family_mean,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,maximin,PALO ALTO CA / HAMILTON #1,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,8,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2019 holdout,8,8,maximin,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2019 holdout,8,8,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2019 holdout,8,8,maximin,PALO ALTO CA / MPL #4,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,maximin,PALO ALTO CA / MPL #5,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,maximin,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2019 holdout,8,8,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,3,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,1,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,1,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,3,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,1,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,1,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,3,1,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,3,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,1,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,2,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,2,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,3,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,2,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,2,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,3,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,2,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,2,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,3,3,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,3,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,3,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,3,3,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,3,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,3,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,3,3,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,3,3,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,3,3,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,5,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,1,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,1,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,1,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,5,1,nominal,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,5,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,1,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,1,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,1,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,5,1,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,5,1,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,5,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,1,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,1,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,5,1,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,2,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,2,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,5,2,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,5,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,2,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,2,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,5,2,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,2,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,5,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,2,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,5,2,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,2,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,5,5,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,5,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,5,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,5,5,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,5,nominal,PALO ALTO CA / WEBSTER #3,520 WEBSTER ST
+Palo Alto,2020 holdout,5,5,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,5,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,5,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,5,5,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,5,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,5,5,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,5,5,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,5,5,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,5,5,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,5,5,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,8,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,1,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,1,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,1,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,1,nominal,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,1,nominal,PALO ALTO CA / CAMBRIDGE #5,475 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,1,nominal,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2020 holdout,8,1,nominal,PALO ALTO CA / RINCONADA LIB 1,1213 NEWELL RD
+Palo Alto,2020 holdout,8,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,1,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,1,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,1,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,1,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,1,family_mean,PALO ALTO CA / CAMBRIDGE #5,475 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,1,family_mean,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2020 holdout,8,1,family_mean,PALO ALTO CA / RINCONADA LIB 3,1213 NEWELL RD
+Palo Alto,2020 holdout,8,1,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,1,maximin,PALO ALTO CA / CAMBRIDGE #5,475 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,1,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,1,maximin,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,2020 holdout,8,1,maximin,PALO ALTO CA / RINCONADA LIB 1,1213 NEWELL RD
+Palo Alto,2020 holdout,8,1,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,1,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,2,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,2,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,8,2,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,2,nominal,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,2,nominal,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,2020 holdout,8,2,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,2020 holdout,8,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,2,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,2,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,8,2,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,2,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,2,family_mean,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,2020 holdout,8,2,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2020 holdout,8,2,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,2,maximin,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,2020 holdout,8,2,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,2,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2020 holdout,8,2,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,2,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,2,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,8,8,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,8,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,8,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,8,8,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,8,nominal,PALO ALTO CA / WEBSTER #3,520 WEBSTER ST
+Palo Alto,2020 holdout,8,8,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,8,nominal,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,8,nominal,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,2020 holdout,8,8,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,8,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,8,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,2020 holdout,8,8,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,8,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,8,family_mean,PALO ALTO CA / WEBSTER #3,520 WEBSTER ST
+Palo Alto,2020 holdout,8,8,family_mean,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,2020 holdout,8,8,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2020 holdout,8,8,maximin,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,2020 holdout,8,8,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,2020 holdout,8,8,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,2020 holdout,8,8,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,2020 holdout,8,8,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,2020 holdout,8,8,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,2020 holdout,8,8,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,2020 holdout,8,8,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Boulder,2020 holdout,3,1,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,3,1,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,3,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,3,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,1,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,3,1,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,3,1,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,3,2,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,3,2,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,3,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,3,2,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,2,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,3,2,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,3,2,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,3,3,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,3,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,3,3,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,3,3,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,3,3,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,3,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,3,3,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,3,3,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,3,3,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,1,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,1,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,5,1,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,5,1,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,1,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,1,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,5,1,family_mean,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,5,1,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,5,1,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,1,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,5,1,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,2,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,2,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,5,2,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,5,2,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,2,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,2,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,2,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,5,2,family_mean,COMM VITALITY / 1000WALNUT2,900 WALNUT ST
+Boulder,2020 holdout,5,2,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,5,2,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,2,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,5,2,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,5,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,5,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,5,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,5,5,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,5,5,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,5,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,5,5,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,5,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,5,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,5,5,family_mean,COMM VITALITY / 1000WALNUT2,900 WALNUT ST
+Boulder,2020 holdout,5,5,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,5,5,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,5,5,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,5,5,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,5,5,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,1,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,1,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,1,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,8,1,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,1,nominal,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,1,nominal,BOULDER / ALPINE ST1,1275 ALPINE AVE
+Boulder,2020 holdout,8,1,nominal,BOULDER / REC CENTER ST1,1360 GILLASPIE DR
+Boulder,2020 holdout,8,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,1,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,1,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,1,family_mean,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,1,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,8,1,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,8,1,family_mean,BOULDER / FACILITIES ST1,1745 14TH STREET
+Boulder,2020 holdout,8,1,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,1,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,1,maximin,BOULDER / FACILITIES ST1,1745 14TH STREET
+Boulder,2020 holdout,8,1,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,8,1,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,1,maximin,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,1,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,8,2,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,2,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,2,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,8,2,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,2,nominal,COMM VITALITY / 1000WALNUT2,900 WALNUT ST
+Boulder,2020 holdout,8,2,nominal,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,2,nominal,COMM VITALITY / 1500PEARL1,1500 PEARL ST
+Boulder,2020 holdout,8,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,2,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,2,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,2,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,2,family_mean,COMM VITALITY / 1000WALNUT2,900 WALNUT ST
+Boulder,2020 holdout,8,2,family_mean,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,2,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,8,2,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,8,2,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,2,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,2,maximin,BOULDER / FACILITIES ST1,1745 14TH STREET
+Boulder,2020 holdout,8,2,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,8,2,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,2,maximin,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,2,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,8,8,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,8,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,8,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,8,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,8,8,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,8,nominal,COMM VITALITY / 1000WALNUT2,900 WALNUT ST
+Boulder,2020 holdout,8,8,nominal,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,8,nominal,COMM VITALITY / 1500PEARL1,1500 PEARL ST
+Boulder,2020 holdout,8,8,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,8,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,8,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,8,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,8,family_mean,COMM VITALITY / 1000WALNUT2,900 WALNUT ST
+Boulder,2020 holdout,8,8,family_mean,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,8,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2020 holdout,8,8,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,8,8,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2020 holdout,8,8,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2020 holdout,8,8,maximin,BOULDER / FACILITIES ST1,1745 14TH STREET
+Boulder,2020 holdout,8,8,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2020 holdout,8,8,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2020 holdout,8,8,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2020 holdout,8,8,maximin,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2020 holdout,8,8,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2021 holdout,3,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,1,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,3,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,1,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,3,1,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,3,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,2,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,3,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,2,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,3,2,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,3,3,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,3,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,3,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,3,3,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,3,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,3,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,3,3,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,3,3,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,3,3,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,1,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,1,nominal,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,5,1,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2021 holdout,5,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,1,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,5,1,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,5,1,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,1,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,5,1,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,5,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,2,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,2,nominal,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,5,2,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2021 holdout,5,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,2,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,2,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,5,2,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,5,2,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,2,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,5,2,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,5,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,5,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,5,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,5,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,5,nominal,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,5,5,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2021 holdout,5,5,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,5,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,5,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,5,5,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,5,5,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,5,5,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,5,5,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,5,5,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,5,5,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,5,5,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,1,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,1,nominal,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,8,1,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2021 holdout,8,1,nominal,BOULDER / FACILITIES ST1,1745 14TH STREET
+Boulder,2021 holdout,8,1,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,1,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2021 holdout,8,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,1,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,1,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,8,1,family_mean,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,8,1,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2021 holdout,8,1,family_mean,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2021 holdout,8,1,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2021 holdout,8,1,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,1,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2021 holdout,8,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,1,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,1,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,8,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,1,maximin,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,8,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,2,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,2,nominal,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,8,2,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2021 holdout,8,2,nominal,BOULDER / FACILITIES ST1,1745 14TH STREET
+Boulder,2021 holdout,8,2,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,2,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2021 holdout,8,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,2,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,2,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,2,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,8,2,family_mean,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,8,2,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2021 holdout,8,2,family_mean,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2021 holdout,8,2,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2021 holdout,8,2,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,2,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2021 holdout,8,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,2,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,2,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,8,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,2,maximin,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,8,8,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,8,nominal,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,8,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,8,nominal,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,8,8,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2021 holdout,8,8,nominal,BOULDER / FACILITIES ST1,1745 14TH STREET
+Boulder,2021 holdout,8,8,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,8,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2021 holdout,8,8,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,8,family_mean,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,8,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,8,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,8,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,8,8,family_mean,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2021 holdout,8,8,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2021 holdout,8,8,family_mean,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2021 holdout,8,8,maximin,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2021 holdout,8,8,maximin,BOULDER / BASELINE ST1,900 BASELINE RD
+Boulder,2021 holdout,8,8,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2021 holdout,8,8,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2021 holdout,8,8,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2021 holdout,8,8,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2021 holdout,8,8,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2021 holdout,8,8,maximin,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2022 holdout,3,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,3,1,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,3,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,3,1,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,3,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,1,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,3,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,3,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,3,2,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,3,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,3,2,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,3,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,2,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,3,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,3,3,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,3,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,3,3,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,3,3,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,3,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,3,3,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,3,3,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,3,3,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,3,3,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,1,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,1,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,1,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,5,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,1,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,1,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,5,1,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,5,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,1,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,1,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,2,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,2,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,2,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,5,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,2,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,2,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,2,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,5,2,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,5,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,2,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,2,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,5,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,5,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,5,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,5,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,5,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,5,5,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,5,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,5,5,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,5,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,5,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,5,5,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,5,5,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,5,5,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,5,5,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,5,5,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,1,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,1,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,1,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,1,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,1,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,1,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2022 holdout,8,1,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2022 holdout,8,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,1,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,1,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,1,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,1,family_mean,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2022 holdout,8,1,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2022 holdout,8,1,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,1,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,1,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2022 holdout,8,1,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,1,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,1,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,1,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,1,maximin,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2022 holdout,8,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,2,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,2,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,2,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,2,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,2,nominal,COMM VITALITY / 1500PEARL1,1500 PEARL ST
+Boulder,2022 holdout,8,2,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,2,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2022 holdout,8,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,2,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,2,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,2,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,2,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,2,family_mean,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2022 holdout,8,2,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2022 holdout,8,2,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,2,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,2,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2022 holdout,8,2,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,2,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,2,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,2,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,2,maximin,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2022 holdout,8,8,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,8,nominal,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,8,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,8,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,8,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,8,nominal,COMM VITALITY / 1500PEARL1,1500 PEARL ST
+Boulder,2022 holdout,8,8,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,8,nominal,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2022 holdout,8,8,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,8,family_mean,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,8,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,8,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,8,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,8,family_mean,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2022 holdout,8,8,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2022 holdout,8,8,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,8,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2022 holdout,8,8,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2022 holdout,8,8,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2022 holdout,8,8,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2022 holdout,8,8,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2022 holdout,8,8,maximin,COMM VITALITY / 1104 SPRUCE1,1100 SPRUCE ST
+Boulder,2022 holdout,8,8,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2022 holdout,8,8,maximin,COMM VITALITY / BOULDER JCTN,2052 JUNCTION PL
+Boulder,2023 holdout,3,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,3,1,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,3,1,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,3,1,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,3,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,3,1,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,3,1,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,3,1,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,3,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,3,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,3,2,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,3,2,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,3,2,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,3,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,3,2,family_mean,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,3,2,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,3,2,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,3,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,3,3,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,3,3,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,3,3,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,3,3,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,3,3,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,3,3,family_mean,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,3,3,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,3,3,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,3,3,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,1,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,1,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,5,1,nominal,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,1,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,5,1,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,1,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,5,1,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,5,1,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,1,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,5,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,1,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,1,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,5,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,2,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,2,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,5,2,nominal,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,2,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,5,2,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,2,family_mean,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,5,2,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,5,2,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,2,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,2,maximin,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,5,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,2,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,2,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,5,5,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,5,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,5,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,5,5,nominal,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,5,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,5,5,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,5,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,5,family_mean,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,5,5,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,5,5,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,5,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,5,5,maximin,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,5,5,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,5,5,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,5,5,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,1,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,1,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,1,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,1,nominal,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,1,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,1,nominal,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2023 holdout,8,1,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,1,nominal,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2023 holdout,8,1,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,1,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,1,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,1,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,1,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,1,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,1,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2023 holdout,8,1,family_mean,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2023 holdout,8,1,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,1,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,1,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,1,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,1,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,1,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,1,maximin,COMM VITALITY / 1400 WALNUT1,1400 WALNUT ST
+Boulder,2023 holdout,8,1,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2023 holdout,8,2,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,2,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,2,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,2,nominal,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,2,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,2,nominal,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,8,2,nominal,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2023 holdout,8,2,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,2,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,2,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,2,family_mean,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,8,2,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,2,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,2,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,2,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,2,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2023 holdout,8,2,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,2,maximin,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,8,2,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,2,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,2,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,2,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,2,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,2,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2023 holdout,8,8,nominal,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,8,nominal,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,8,nominal,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,8,nominal,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,8,nominal,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,8,nominal,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,8,8,nominal,BOULDER / ATRIUM ST1,1770 13TH ST
+Boulder,2023 holdout,8,8,nominal,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,8,family_mean,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,8,family_mean,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,8,family_mean,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,8,8,family_mean,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,8,family_mean,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,8,family_mean,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,8,family_mean,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,8,family_mean,COMM VITALITY / 1500PEARL2,1500 PEARL ST
+Boulder,2023 holdout,8,8,maximin,BOULDER / CARPENTER PARK1,1505 30TH ST
+Boulder,2023 holdout,8,8,maximin,BOULDER / CARPENTER PARK2,1505 30TH ST
+Boulder,2023 holdout,8,8,maximin,BOULDER / EAST REC,5660 SIOUX DR
+Boulder,2023 holdout,8,8,maximin,BOULDER / N BOULDER REC 1,3172 BROADWAY
+Boulder,2023 holdout,8,8,maximin,BOULDER / REC CENTER ST2,1360 GILLASPIE DR
+Boulder,2023 holdout,8,8,maximin,COMM VITALITY / 1000WALNUT1,900 WALNUT ST
+Boulder,2023 holdout,8,8,maximin,COMM VITALITY / 1100WALNUT1,1100 WALNUT
+Boulder,2023 holdout,8,8,maximin,COMM VITALITY / 1500PEARL2,1500 PEARL ST

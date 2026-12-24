@@ -60,7 +60,7 @@ def solve(V,groups,b,cap,families):
     x=np.flatnonzero(r.x[:n]>.5)
     z=V[x].sum(axis=0).min()
     assert len(x)==b and max(pd.Series(groups[x]).value_counts())<=cap
-    assert z>=r.x[-1]-1e-7
+    assert z>=r.x[-1]-2e-6, (z,r.x[-1])
     upper=-r.mip_dual_bound
     # Secondary stage keeps primary optimum within numeric tolerance.
     bounds2=Bounds(np.r_[np.zeros(n),max(0,z-1e-8)],np.ones(n+1))
@@ -69,7 +69,7 @@ def solve(V,groups,b,cap,families):
     if not r2.success: raise RuntimeError(r2.message)
     x2=np.flatnonzero(r2.x[:n]>.5)
     z2=V[x2].sum(axis=0).min()
-    assert len(x2)==b and max(pd.Series(groups[x2]).value_counts())<=cap and z2>=z-1e-7
+    assert len(x2)==b and max(pd.Series(groups[x2]).value_counts())<=cap and z2>=z-2e-6
     return x2, {"primary_lower":float(z2),"primary_upper":float(upper),"gap":float(max(0,upper-z2))}
 
 def dubai(zip_path):

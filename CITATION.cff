@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If using the software, cite this repository and its published parent research."
-title: "Scenario-Robust Inspection Portfolios for EV Charging Infrastructure"
+title: "Drift-Audited Robust Inspection Portfolios for EV Charging Infrastructure"
 authors:
   - family-names: Malkawi
     given-names: Ghassan
     orcid: "https://orcid.org/0000-0002-5320-7561"
-version: "R01"
+version: "R02"
 date-released: 2026-12-25
 repository-code: "https://github.com/shaikhamalkawi-ux/ev-inspection-portfolio-robustness"
 license: CC0-1.0
