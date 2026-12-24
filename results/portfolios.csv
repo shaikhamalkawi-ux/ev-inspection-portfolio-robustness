@@ -1,0 +1,415 @@
+dataset,budget,cap,method,candidate,group
+Dubai,5,1,nominal,S1421,124
+Dubai,5,1,nominal,S208,123
+Dubai,5,1,nominal,S1241,118
+Dubai,5,1,nominal,S3559,119
+Dubai,5,1,nominal,S1725,316
+Dubai,5,1,family_mean,S1421,124
+Dubai,5,1,family_mean,S208,123
+Dubai,5,1,family_mean,S1241,118
+Dubai,5,1,family_mean,S3559,119
+Dubai,5,1,family_mean,S1725,316
+Dubai,5,1,maximin,S121,316
+Dubai,5,1,maximin,S1240,118
+Dubai,5,1,maximin,S1421,124
+Dubai,5,1,maximin,S208,123
+Dubai,5,1,maximin,S3559,119
+Dubai,5,3,nominal,S1421,124
+Dubai,5,3,nominal,S3473,124
+Dubai,5,3,nominal,S493,124
+Dubai,5,3,nominal,S208,123
+Dubai,5,3,nominal,S1304,123
+Dubai,5,3,family_mean,S1421,124
+Dubai,5,3,family_mean,S3473,124
+Dubai,5,3,family_mean,S493,124
+Dubai,5,3,family_mean,S208,123
+Dubai,5,3,family_mean,S1304,123
+Dubai,5,3,maximin,S1304,123
+Dubai,5,3,maximin,S1421,124
+Dubai,5,3,maximin,S208,123
+Dubai,5,3,maximin,S3473,124
+Dubai,5,3,maximin,S493,124
+Dubai,5,5,nominal,S1421,124
+Dubai,5,5,nominal,S3473,124
+Dubai,5,5,nominal,S493,124
+Dubai,5,5,nominal,S3498,124
+Dubai,5,5,nominal,S3457,124
+Dubai,5,5,family_mean,S1421,124
+Dubai,5,5,family_mean,S3473,124
+Dubai,5,5,family_mean,S493,124
+Dubai,5,5,family_mean,S3498,124
+Dubai,5,5,family_mean,S3457,124
+Dubai,5,5,maximin,S1421,124
+Dubai,5,5,maximin,S3457,124
+Dubai,5,5,maximin,S3473,124
+Dubai,5,5,maximin,S3498,124
+Dubai,5,5,maximin,S493,124
+Dubai,10,1,nominal,S1421,124
+Dubai,10,1,nominal,S208,123
+Dubai,10,1,nominal,S1241,118
+Dubai,10,1,nominal,S3559,119
+Dubai,10,1,nominal,S1725,316
+Dubai,10,1,nominal,S468,312
+Dubai,10,1,nominal,S1588,317
+Dubai,10,1,nominal,S4286,125
+Dubai,10,1,nominal,S4513,129
+Dubai,10,1,nominal,S1423,313
+Dubai,10,1,family_mean,S1421,124
+Dubai,10,1,family_mean,S208,123
+Dubai,10,1,family_mean,S1241,118
+Dubai,10,1,family_mean,S3559,119
+Dubai,10,1,family_mean,S1725,316
+Dubai,10,1,family_mean,S468,312
+Dubai,10,1,family_mean,S1588,317
+Dubai,10,1,family_mean,S4286,125
+Dubai,10,1,family_mean,S4513,129
+Dubai,10,1,family_mean,S1423,313
+Dubai,10,1,maximin,S121,316
+Dubai,10,1,maximin,S1241,118
+Dubai,10,1,maximin,S1421,124
+Dubai,10,1,maximin,S1423,313
+Dubai,10,1,maximin,S1588,317
+Dubai,10,1,maximin,S208,123
+Dubai,10,1,maximin,S210,125
+Dubai,10,1,maximin,S3559,119
+Dubai,10,1,maximin,S4513,129
+Dubai,10,1,maximin,S468,312
+Dubai,10,3,nominal,S1421,124
+Dubai,10,3,nominal,S3473,124
+Dubai,10,3,nominal,S493,124
+Dubai,10,3,nominal,S208,123
+Dubai,10,3,nominal,S1304,123
+Dubai,10,3,nominal,S3471,123
+Dubai,10,3,nominal,S1241,118
+Dubai,10,3,nominal,S1240,118
+Dubai,10,3,nominal,S3613,118
+Dubai,10,3,nominal,S3559,119
+Dubai,10,3,family_mean,S1421,124
+Dubai,10,3,family_mean,S3473,124
+Dubai,10,3,family_mean,S493,124
+Dubai,10,3,family_mean,S208,123
+Dubai,10,3,family_mean,S1304,123
+Dubai,10,3,family_mean,S3471,123
+Dubai,10,3,family_mean,S1241,118
+Dubai,10,3,family_mean,S1240,118
+Dubai,10,3,family_mean,S3613,118
+Dubai,10,3,family_mean,S3559,119
+Dubai,10,3,maximin,S1240,118
+Dubai,10,3,maximin,S1241,118
+Dubai,10,3,maximin,S1304,123
+Dubai,10,3,maximin,S1421,124
+Dubai,10,3,maximin,S208,123
+Dubai,10,3,maximin,S3471,123
+Dubai,10,3,maximin,S3473,124
+Dubai,10,3,maximin,S3559,119
+Dubai,10,3,maximin,S3613,118
+Dubai,10,3,maximin,S493,124
+Dubai,10,10,nominal,S1421,124
+Dubai,10,10,nominal,S3473,124
+Dubai,10,10,nominal,S493,124
+Dubai,10,10,nominal,S3498,124
+Dubai,10,10,nominal,S3457,124
+Dubai,10,10,nominal,S3472,124
+Dubai,10,10,nominal,S3451,124
+Dubai,10,10,nominal,S3496,124
+Dubai,10,10,nominal,S282,124
+Dubai,10,10,nominal,S283,124
+Dubai,10,10,family_mean,S1421,124
+Dubai,10,10,family_mean,S3473,124
+Dubai,10,10,family_mean,S493,124
+Dubai,10,10,family_mean,S3498,124
+Dubai,10,10,family_mean,S3457,124
+Dubai,10,10,family_mean,S3472,124
+Dubai,10,10,family_mean,S3451,124
+Dubai,10,10,family_mean,S3496,124
+Dubai,10,10,family_mean,S282,124
+Dubai,10,10,family_mean,S283,124
+Dubai,10,10,maximin,S1421,124
+Dubai,10,10,maximin,S282,124
+Dubai,10,10,maximin,S3451,124
+Dubai,10,10,maximin,S3457,124
+Dubai,10,10,maximin,S3472,124
+Dubai,10,10,maximin,S3473,124
+Dubai,10,10,maximin,S3474,124
+Dubai,10,10,maximin,S3496,124
+Dubai,10,10,maximin,S3498,124
+Dubai,10,10,maximin,S493,124
+Dubai,15,1,nominal,S1421,124
+Dubai,15,1,nominal,S208,123
+Dubai,15,1,nominal,S1241,118
+Dubai,15,1,nominal,S3559,119
+Dubai,15,1,nominal,S1725,316
+Dubai,15,1,nominal,S468,312
+Dubai,15,1,nominal,S1588,317
+Dubai,15,1,nominal,S4286,125
+Dubai,15,1,nominal,S4513,129
+Dubai,15,1,nominal,S1423,313
+Dubai,15,1,nominal,S823,117
+Dubai,15,1,nominal,S4540,128
+Dubai,15,1,nominal,S012,115
+Dubai,15,1,nominal,S1119,112
+Dubai,15,1,nominal,S067,114
+Dubai,15,1,family_mean,S1421,124
+Dubai,15,1,family_mean,S208,123
+Dubai,15,1,family_mean,S1241,118
+Dubai,15,1,family_mean,S3559,119
+Dubai,15,1,family_mean,S1725,316
+Dubai,15,1,family_mean,S468,312
+Dubai,15,1,family_mean,S1588,317
+Dubai,15,1,family_mean,S4286,125
+Dubai,15,1,family_mean,S4513,129
+Dubai,15,1,family_mean,S1423,313
+Dubai,15,1,family_mean,S4540,128
+Dubai,15,1,family_mean,S823,117
+Dubai,15,1,family_mean,S012,115
+Dubai,15,1,family_mean,S1119,112
+Dubai,15,1,family_mean,S067,114
+Dubai,15,1,maximin,S012,115
+Dubai,15,1,maximin,S067,114
+Dubai,15,1,maximin,S1119,112
+Dubai,15,1,maximin,S121,316
+Dubai,15,1,maximin,S1240,118
+Dubai,15,1,maximin,S1421,124
+Dubai,15,1,maximin,S1423,313
+Dubai,15,1,maximin,S1588,317
+Dubai,15,1,maximin,S208,123
+Dubai,15,1,maximin,S210,125
+Dubai,15,1,maximin,S3559,119
+Dubai,15,1,maximin,S4513,129
+Dubai,15,1,maximin,S4540,128
+Dubai,15,1,maximin,S468,312
+Dubai,15,1,maximin,S823,117
+Dubai,15,3,nominal,S1421,124
+Dubai,15,3,nominal,S3473,124
+Dubai,15,3,nominal,S493,124
+Dubai,15,3,nominal,S208,123
+Dubai,15,3,nominal,S1304,123
+Dubai,15,3,nominal,S3471,123
+Dubai,15,3,nominal,S1241,118
+Dubai,15,3,nominal,S1240,118
+Dubai,15,3,nominal,S3613,118
+Dubai,15,3,nominal,S3559,119
+Dubai,15,3,nominal,S294,119
+Dubai,15,3,nominal,S3560,119
+Dubai,15,3,nominal,S1725,316
+Dubai,15,3,nominal,S121,316
+Dubai,15,3,nominal,S468,312
+Dubai,15,3,family_mean,S1421,124
+Dubai,15,3,family_mean,S3473,124
+Dubai,15,3,family_mean,S493,124
+Dubai,15,3,family_mean,S208,123
+Dubai,15,3,family_mean,S1304,123
+Dubai,15,3,family_mean,S3471,123
+Dubai,15,3,family_mean,S1241,118
+Dubai,15,3,family_mean,S1240,118
+Dubai,15,3,family_mean,S3613,118
+Dubai,15,3,family_mean,S3559,119
+Dubai,15,3,family_mean,S294,119
+Dubai,15,3,family_mean,S3560,119
+Dubai,15,3,family_mean,S1725,316
+Dubai,15,3,family_mean,S121,316
+Dubai,15,3,family_mean,S468,312
+Dubai,15,3,maximin,S1240,118
+Dubai,15,3,maximin,S1241,118
+Dubai,15,3,maximin,S1304,123
+Dubai,15,3,maximin,S1421,124
+Dubai,15,3,maximin,S1722,316
+Dubai,15,3,maximin,S1725,316
+Dubai,15,3,maximin,S208,123
+Dubai,15,3,maximin,S294,119
+Dubai,15,3,maximin,S3379,312
+Dubai,15,3,maximin,S3471,123
+Dubai,15,3,maximin,S3473,124
+Dubai,15,3,maximin,S3559,119
+Dubai,15,3,maximin,S3560,119
+Dubai,15,3,maximin,S3613,118
+Dubai,15,3,maximin,S493,124
+Dubai,15,15,nominal,S1421,124
+Dubai,15,15,nominal,S3473,124
+Dubai,15,15,nominal,S493,124
+Dubai,15,15,nominal,S3498,124
+Dubai,15,15,nominal,S3457,124
+Dubai,15,15,nominal,S3472,124
+Dubai,15,15,nominal,S3451,124
+Dubai,15,15,nominal,S3496,124
+Dubai,15,15,nominal,S282,124
+Dubai,15,15,nominal,S283,124
+Dubai,15,15,nominal,S3474,124
+Dubai,15,15,nominal,S281,124
+Dubai,15,15,nominal,S5133,124
+Dubai,15,15,nominal,S3497,124
+Dubai,15,15,nominal,S6663,124
+Dubai,15,15,family_mean,S1421,124
+Dubai,15,15,family_mean,S3473,124
+Dubai,15,15,family_mean,S493,124
+Dubai,15,15,family_mean,S3498,124
+Dubai,15,15,family_mean,S3457,124
+Dubai,15,15,family_mean,S3472,124
+Dubai,15,15,family_mean,S3451,124
+Dubai,15,15,family_mean,S3496,124
+Dubai,15,15,family_mean,S282,124
+Dubai,15,15,family_mean,S283,124
+Dubai,15,15,family_mean,S3474,124
+Dubai,15,15,family_mean,S281,124
+Dubai,15,15,family_mean,S5133,124
+Dubai,15,15,family_mean,S3497,124
+Dubai,15,15,family_mean,S6663,124
+Dubai,15,15,maximin,S1421,124
+Dubai,15,15,maximin,S281,124
+Dubai,15,15,maximin,S282,124
+Dubai,15,15,maximin,S283,124
+Dubai,15,15,maximin,S3451,124
+Dubai,15,15,maximin,S3457,124
+Dubai,15,15,maximin,S3472,124
+Dubai,15,15,maximin,S3473,124
+Dubai,15,15,maximin,S3474,124
+Dubai,15,15,maximin,S3475,124
+Dubai,15,15,maximin,S3496,124
+Dubai,15,15,maximin,S3498,124
+Dubai,15,15,maximin,S493,124
+Dubai,15,15,maximin,S5133,124
+Dubai,15,15,maximin,S6663,124
+Palo Alto,3,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,1,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,1,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,3,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,1,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,1,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,3,1,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,3,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,1,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,2,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,2,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,3,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,2,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,2,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,3,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,2,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,2,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,3,3,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,3,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,3,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,3,3,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,3,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,3,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,3,3,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,3,3,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,3,3,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,5,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,1,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,1,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,1,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,5,1,nominal,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,5,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,1,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,1,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,1,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,5,1,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,5,1,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,5,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,1,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,1,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,5,1,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,2,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,2,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,5,2,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,5,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,2,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,2,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,5,2,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,2,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,5,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,2,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,5,2,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,2,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,5,5,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,5,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,5,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,5,5,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,5,nominal,PALO ALTO CA / WEBSTER #3,520 WEBSTER ST
+Palo Alto,5,5,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,5,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,5,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,5,5,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,5,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,5,5,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,5,5,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,5,5,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,5,5,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,5,5,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,8,1,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,1,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,1,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,1,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,8,1,nominal,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,1,nominal,PALO ALTO CA / CAMBRIDGE #5,475 CAMBRIDGE AVE
+Palo Alto,8,1,nominal,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,8,1,nominal,PALO ALTO CA / RINCONADA LIB 1,1213 NEWELL RD
+Palo Alto,8,1,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,1,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,1,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,1,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,1,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,8,1,family_mean,PALO ALTO CA / CAMBRIDGE #5,475 CAMBRIDGE AVE
+Palo Alto,8,1,family_mean,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,8,1,family_mean,PALO ALTO CA / RINCONADA LIB 3,1213 NEWELL RD
+Palo Alto,8,1,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,1,maximin,PALO ALTO CA / CAMBRIDGE #5,475 CAMBRIDGE AVE
+Palo Alto,8,1,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,1,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,1,maximin,PALO ALTO CA / MPL #6,3700 MIDDLEFIELD RD
+Palo Alto,8,1,maximin,PALO ALTO CA / RINCONADA LIB 1,1213 NEWELL RD
+Palo Alto,8,1,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,8,1,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,2,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,2,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,2,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,8,2,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,2,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,8,2,nominal,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,2,nominal,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,8,2,nominal,PALO ALTO CA / HIGH #1,528 HIGH ST
+Palo Alto,8,2,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,2,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,2,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,8,2,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,2,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,2,family_mean,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,8,2,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,8,2,family_mean,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,8,2,maximin,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,8,2,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,2,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,2,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,8,2,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,2,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,8,2,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,2,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,8,8,nominal,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,8,nominal,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,8,nominal,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,8,8,nominal,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,8,nominal,PALO ALTO CA / WEBSTER #3,520 WEBSTER ST
+Palo Alto,8,8,nominal,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,8,8,nominal,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,8,nominal,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,8,8,family_mean,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,8,family_mean,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,8,family_mean,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST
+Palo Alto,8,8,family_mean,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,8,family_mean,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,8,family_mean,PALO ALTO CA / WEBSTER #3,520 WEBSTER ST
+Palo Alto,8,8,family_mean,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,8,8,family_mean,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,8,8,maximin,PALO ALTO CA / BRYANT #5,445 BRYANT ST
+Palo Alto,8,8,maximin,PALO ALTO CA / BRYANT #6,445 BRYANT ST
+Palo Alto,8,8,maximin,PALO ALTO CA / HAMILTON #2,250 HAMILTON AVE
+Palo Alto,8,8,maximin,PALO ALTO CA / HIGH #2,528 HIGH ST
+Palo Alto,8,8,maximin,PALO ALTO CA / HIGH #3,528 HIGH ST
+Palo Alto,8,8,maximin,PALO ALTO CA / TED THOMPSON #1,275 CAMBRIDGE AVE
+Palo Alto,8,8,maximin,PALO ALTO CA / WEBSTER #1,520 WEBSTER ST
+Palo Alto,8,8,maximin,PALO ALTO CA / WEBSTER #2,520 WEBSTER ST

@@ -1,0 +1,10 @@
+{
+  "summary_rows": 81,
+  "scenario_rows": 2484,
+  "portfolio_rows": 414,
+  "retention_identity": "PASS",
+  "group_cap_and_budget": "PASS",
+  "train_dominance_within_tolerance": "PASS",
+  "worst_recomputed": "PASS",
+  "max_solver_gap": 1.0000000000287557e-06
+}

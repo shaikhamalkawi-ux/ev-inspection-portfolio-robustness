@@ -1,0 +1,82 @@
+dataset,budget,cap,method,split,worst_unconstrained_retention
+Dubai,5,1,family_mean,train,0.43965391830102213
+Dubai,5,1,maximin,train,0.4404015592952046
+Dubai,5,1,nominal,train,0.43965391830102213
+Dubai,5,3,family_mean,train,0.859080815336255
+Dubai,5,3,maximin,train,0.8590808153362548
+Dubai,5,3,nominal,train,0.859080815336255
+Dubai,5,5,family_mean,train,0.9747429528567879
+Dubai,5,5,maximin,train,0.9747429528567877
+Dubai,5,5,nominal,train,0.9747429528567879
+Dubai,10,1,family_mean,train,0.4246456783791622
+Dubai,10,1,maximin,train,0.4254595604062956
+Dubai,10,1,nominal,train,0.4246456783791622
+Dubai,10,3,family_mean,train,0.7462410616403179
+Dubai,10,3,maximin,train,0.7462410616403178
+Dubai,10,3,nominal,train,0.7462410616403179
+Dubai,10,10,family_mean,train,0.9878182281980599
+Dubai,10,10,maximin,train,0.9909952266804481
+Dubai,10,10,nominal,train,0.9878182281980599
+Dubai,15,1,family_mean,train,0.43167492813369895
+Dubai,15,1,maximin,train,0.4316231899818283
+Dubai,15,1,nominal,train,0.43167492813369895
+Dubai,15,3,family_mean,train,0.6957652890542366
+Dubai,15,3,maximin,train,0.6955457152365313
+Dubai,15,3,nominal,train,0.6957652890542366
+Dubai,15,15,family_mean,train,0.9892231224091611
+Dubai,15,15,maximin,train,0.9951911187732944
+Dubai,15,15,nominal,train,0.9892231224091611
+Palo Alto,3,1,family_mean,test,0.7964509394572025
+Palo Alto,3,1,family_mean,train,0.9113417159435696
+Palo Alto,3,1,maximin,test,0.6823734729493892
+Palo Alto,3,1,maximin,train,0.9188417713108764
+Palo Alto,3,1,nominal,test,0.7964509394572025
+Palo Alto,3,1,nominal,train,0.9113417159435696
+Palo Alto,3,2,family_mean,test,0.7068062827225131
+Palo Alto,3,2,family_mean,train,0.9420091324200913
+Palo Alto,3,2,maximin,test,0.7068062827225131
+Palo Alto,3,2,maximin,train,0.9420091324200913
+Palo Alto,3,2,nominal,test,0.7068062827225131
+Palo Alto,3,2,nominal,train,0.9420091324200913
+Palo Alto,3,3,family_mean,test,0.7068062827225131
+Palo Alto,3,3,family_mean,train,0.9420091324200913
+Palo Alto,3,3,maximin,test,0.7068062827225131
+Palo Alto,3,3,maximin,train,0.9420091324200913
+Palo Alto,3,3,nominal,test,0.7068062827225131
+Palo Alto,3,3,nominal,train,0.9420091324200913
+Palo Alto,5,1,family_mean,test,0.7328431372549019
+Palo Alto,5,1,family_mean,train,0.9376088166834405
+Palo Alto,5,1,maximin,test,0.7328431372549019
+Palo Alto,5,1,maximin,train,0.9376088166834405
+Palo Alto,5,1,nominal,test,0.7328431372549019
+Palo Alto,5,1,nominal,train,0.9376088166834405
+Palo Alto,5,2,family_mean,test,0.7686131386861313
+Palo Alto,5,2,family_mean,train,0.9291222218374185
+Palo Alto,5,2,maximin,test,0.7132352941176471
+Palo Alto,5,2,maximin,train,0.9532991865019584
+Palo Alto,5,2,nominal,test,0.7132352941176471
+Palo Alto,5,2,nominal,train,0.9532991865019584
+Palo Alto,5,5,family_mean,test,0.7686131386861313
+Palo Alto,5,5,family_mean,train,0.9291222218374185
+Palo Alto,5,5,maximin,test,0.7132352941176471
+Palo Alto,5,5,maximin,train,0.9532991865019584
+Palo Alto,5,5,nominal,test,0.7343065693430657
+Palo Alto,5,5,nominal,train,0.9313046098222356
+Palo Alto,8,1,family_mean,test,0.755629076948799
+Palo Alto,8,1,family_mean,train,0.783731853116994
+Palo Alto,8,1,maximin,test,0.755629076948799
+Palo Alto,8,1,maximin,train,0.7783945345858241
+Palo Alto,8,1,nominal,test,0.755629076948799
+Palo Alto,8,1,nominal,train,0.7783945345858241
+Palo Alto,8,2,family_mean,test,0.7256438969764838
+Palo Alto,8,2,family_mean,train,0.9513535518013434
+Palo Alto,8,2,maximin,test,0.7256438969764838
+Palo Alto,8,2,maximin,train,0.9513535518013434
+Palo Alto,8,2,nominal,test,0.7413213885778276
+Palo Alto,8,2,nominal,train,0.9410035388972926
+Palo Alto,8,8,family_mean,test,0.6884014708936971
+Palo Alto,8,8,family_mean,train,0.9477272727272728
+Palo Alto,8,8,maximin,test,0.7256438969764838
+Palo Alto,8,8,maximin,train,0.9513535518013434
+Palo Alto,8,8,nominal,test,0.7245240761478163
+Palo Alto,8,8,nominal,train,0.9407693873397109

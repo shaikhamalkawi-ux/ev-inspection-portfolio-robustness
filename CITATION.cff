@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If using the software, cite this repository and its published parent research."
+title: "Scenario-Robust Inspection Portfolios for EV Charging Infrastructure"
+authors:
+  - family-names: Malkawi
+    given-names: Ghassan
+    orcid: "https://orcid.org/0000-0002-5320-7561"
+version: "R01"
+date-released: 2026-12-25
+repository-code: "https://github.com/shaikhamalkawi-ux/ev-inspection-portfolio-robustness"
+license: CC0-1.0
+references:
+  - type: article
+    title: "An Interaction-Aware NI-EA Framework for EV Charging-Station Siting: Source-Conditioned Robust Candidate Sets and Bounded Spatial Evidence in Dubai"
+    authors:
+      - family-names: Malkawi
+        given-names: Ghassan
+      - family-names: Alazzam
+        given-names: Azmi
+      - family-names: Elsayed
+        given-names: Ahmed Abdelaziz
+      - family-names: Omari
+        given-names: Asem
+      - family-names: Badreddine
+        given-names: Said
+      - family-names: Hussein
+        given-names: Bakeel
+      - family-names: Alhagyan
+        given-names: Mohammed
+      - family-names: Altigani
+        given-names: Abdelrahman
+    journal: World Electric Vehicle Journal
+    volume: 17
+    issue: 8
+    year: 2026
+    doi: 10.3390/wevj17080411
