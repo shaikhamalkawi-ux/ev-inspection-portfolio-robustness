@@ -1,0 +1,23 @@
+{
+  "settings_all": 913,
+  "method_rows": 10956,
+  "settings_legacy": 469,
+  "settings_external_all_sensitivity": 444,
+  "strict_external_h4": 51,
+  "weekday80_external_h4": 118,
+  "legacy_replay_rows": 2814,
+  "legacy_max_abs_error": 4.440892098500626e-16,
+  "real_enumeration_vs_milp_checks": 22,
+  "real_enumeration_max_gap": 2.220446049250313e-16,
+  "max_optimization_gap": 1.0000000003618226e-06,
+  "max_milp_absolute_gap": 1.0000000002508005e-06,
+  "milp_calls": 5668,
+  "runtime_seconds_sum": 237.65477805600312,
+  "runtime_seconds_max": 4.2150569850018655,
+  "infeasible_settings": 288,
+  "optimization_withheld": 0,
+  "calibrated_all": 720,
+  "calibrated_certificate_dominance_checks": 720,
+  "positive_cert_gain_settings": 402,
+  "dominance_violations_gt_3e6": 0
+}

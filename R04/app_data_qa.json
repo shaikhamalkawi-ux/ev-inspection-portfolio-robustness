@@ -1,0 +1,7 @@
+{
+  "records": 913,
+  "unique_keys": 913,
+  "methods": 12,
+  "dominance_check": "pass",
+  "coverage": 366
+}

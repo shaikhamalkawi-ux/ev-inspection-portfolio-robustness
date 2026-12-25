@@ -1,6 +1,12 @@
+# R04 active release
+
+[Direct directional-envelope optimization: chronological audit](R04/README.md) — new Caltech, JPL, SFU and Utrecht source analyses; conditional-envelope dominance is not realized performance dominance. [R04 explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/) · [R03 archived explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r03.html) · [R02 archived explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r02.html).
+
+---
+
 # R03 active release
 
-[Past-calibrated directional drift audit](R03/README.md) — rolling quarter holdouts, documented duplicate source audit, Norwegian residential location sensitivity. [R03 explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/) · [R02 archived explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r02.html). Previous R02 documentation follows.
+[Past-calibrated directional drift audit](R03/README.md) — rolling quarter holdouts, documented duplicate source audit, Norwegian residential location sensitivity. [R03 explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r03.html) · [R02 archived explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r02.html). Previous R02 documentation follows.
 
 # Drift-Audited Robust Inspection Portfolios for EV Charging Infrastructure
 

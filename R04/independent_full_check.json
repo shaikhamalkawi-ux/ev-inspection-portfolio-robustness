@@ -1,0 +1,9 @@
+{
+  "directional_distances": 7302,
+  "feasible_lists": 10043,
+  "exact_family_inequalities": 20086,
+  "past_only_thresholds": 5754,
+  "empirical_family_checks": 15840,
+  "max_numeric_error": 4.440892098500626e-16,
+  "settings": 913
+}

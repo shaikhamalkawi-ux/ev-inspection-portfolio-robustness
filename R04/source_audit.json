@@ -1,0 +1,67 @@
+{
+  "Utrecht": {
+    "raw_rows": 55379,
+    "duplicates": 0,
+    "valid_positive": 55379,
+    "invalid_date": 0,
+    "invalid_id_or_group": 0,
+    "nonpositive": 0,
+    "nonfinite_energy": 0,
+    "raw_units": 168,
+    "raw_groups": 15,
+    "first_day": "2020-08-25",
+    "last_day": "2024-10-02",
+    "timezone": "Europe/Amsterdam recorded local; README",
+    "channels": 311,
+    "globally_multigroup_units": 0,
+    "prefilter": "publisher excludes <1 kWh, <10 min, >24h; no user data used"
+  },
+  "Caltech": {
+    "raw_rows": 31424,
+    "duplicates": 0,
+    "valid_positive": 31424,
+    "invalid_date": 0,
+    "invalid_id_or_group": 0,
+    "nonpositive": 0,
+    "nonfinite_energy": 0,
+    "raw_units": 55,
+    "raw_groups": 2,
+    "first_day": "2018-04-25",
+    "last_day": "2021-09-13",
+    "timezone": "UTC -> America/Los_Angeles",
+    "globally_multigroup_units": 54
+  },
+  "JPL": {
+    "raw_rows": 33638,
+    "duplicates": 0,
+    "valid_positive": 33638,
+    "invalid_date": 0,
+    "invalid_id_or_group": 0,
+    "nonpositive": 0,
+    "nonfinite_energy": 0,
+    "raw_units": 52,
+    "raw_groups": 1,
+    "first_day": "2018-09-05",
+    "last_day": "2021-09-13",
+    "timezone": "UTC -> America/Los_Angeles",
+    "globally_multigroup_units": 0
+  },
+  "SFU": {
+    "raw_rows": 34944,
+    "duplicates": 0,
+    "valid_positive": 31099,
+    "invalid_date": 0,
+    "invalid_id_or_group": 0,
+    "nonpositive": 3845,
+    "nonfinite_energy": 0,
+    "raw_units": 13,
+    "raw_groups": 12,
+    "first_day": "2019-11-06",
+    "last_day": "2023-07-03",
+    "timezone": "UTC epoch -> America/Vancouver",
+    "stated_minus_converted_seconds": {
+      "0.0": 34944
+    },
+    "globally_multigroup_units": 5
+  }
+}
