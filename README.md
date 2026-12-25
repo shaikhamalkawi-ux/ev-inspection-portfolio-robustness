@@ -1,3 +1,7 @@
+# R03 active release
+
+[Past-calibrated directional drift audit](R03/README.md) — rolling quarter holdouts, documented duplicate source audit, Norwegian residential location sensitivity. [R03 explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/) · [R02 archived explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r02.html). Previous R02 documentation follows.
+
 # Drift-Audited Robust Inspection Portfolios for EV Charging Infrastructure
 
 **R02 research draft • IMACS 2027 prospective submission**
