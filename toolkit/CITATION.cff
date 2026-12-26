@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software or aggregate benchmark, cite this version using the metadata below."
+title: "Localized Drift Portfolio Toolkit and EV Charging Benchmark (R07.1)"
+type: software
+version: 1.0.0
+date-released: 2026-12-27
+authors:
+  - family-names: Alsbakhi
+    given-names: Abdulhamid
+    affiliation: Canadian University Dubai
+  - family-names: Malkawi
+    given-names: Ghassan
+    affiliation: Higher Colleges of Technology
+    orcid: "https://orcid.org/0000-0002-5320-7561"
+  - family-names: Elsayed
+    given-names: Ahmed
+    affiliation: Canadian University Dubai
+  - family-names: Mamo
+    given-names: Henok
+    affiliation: Higher Colleges of Technology
+  - family-names: Eltaif
+    given-names: Tawfig
+    affiliation: Higher Colleges of Technology
+  - family-names: Abu Hilal
+    given-names: Hasan
+    affiliation: Higher Colleges of Technology
+  - family-names: Abuharaz
+    given-names: Mazin
+    affiliation: Higher Colleges of Technology
+abstract: "Exact reference-local paired-drift bounds and finite-lag conditional optimization for partition-capped portfolios, with reusable Python and browser code, synthetic cross-domain examples, tests, and aggregate China–Switzerland EV charging benchmark evidence."
+license: CC0-1.0
+repository-code: "https://github.com/shaikhamalkawi-ux/ev-inspection-portfolio-robustness"
+url: "https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/local-drift.html"
+keywords:
+  - robust combinatorial optimization
+  - inspection prioritization
+  - portfolio selection
+  - drift certificate
+  - reproducible benchmark

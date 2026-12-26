@@ -1,0 +1,52 @@
+{
+  "title": "Localized Drift Portfolio Toolkit and EV Charging Benchmark (R07.1)",
+  "upload_type": "software",
+  "description": "Exact reference-local paired-drift bounds and finite-lag conditional optimization for partition-capped portfolios, with reusable Python and browser code, synthetic cross-domain examples, tests, and aggregate China–Switzerland EV charging benchmark evidence. Synthetic examples are not empirical evidence. Original code and aggregate tables only; third-party source records are not redistributed. The R07 paper and results are unchanged.",
+  "creators": [
+    {
+      "name": "Alsbakhi, Abdulhamid",
+      "affiliation": "Canadian University Dubai"
+    },
+    {
+      "name": "Malkawi, Ghassan",
+      "affiliation": "Higher Colleges of Technology",
+      "orcid": "0000-0002-5320-7561"
+    },
+    {
+      "name": "Elsayed, Ahmed",
+      "affiliation": "Canadian University Dubai"
+    },
+    {
+      "name": "Mamo, Henok",
+      "affiliation": "Higher Colleges of Technology"
+    },
+    {
+      "name": "Eltaif, Tawfig",
+      "affiliation": "Higher Colleges of Technology"
+    },
+    {
+      "name": "Abu Hilal, Hasan",
+      "affiliation": "Higher Colleges of Technology"
+    },
+    {
+      "name": "Abuharaz, Mazin",
+      "affiliation": "Higher Colleges of Technology"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "cc-zero",
+  "keywords": [
+    "robust combinatorial optimization",
+    "inspection prioritization",
+    "portfolio selection",
+    "drift certificate",
+    "reproducible benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/shaikhamalkawi-ux/ev-inspection-portfolio-robustness",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

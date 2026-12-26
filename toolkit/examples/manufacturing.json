@@ -1,0 +1,62 @@
+{
+  "description": "Synthetic production machinery maintenance priority scores (not field data)",
+  "ids": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+  ],
+  "groups": [
+    "LineA",
+    "LineA",
+    "LineA",
+    "LineB",
+    "LineB",
+    "LineB",
+    "LineC",
+    "LineC",
+    "LineC"
+  ],
+  "historical": [
+    18,
+    12,
+    4,
+    16,
+    6,
+    3,
+    11,
+    8,
+    7
+  ],
+  "current": [
+    7,
+    16,
+    9,
+    15,
+    12,
+    4,
+    4,
+    13,
+    10
+  ],
+  "anchor": [
+    "M3",
+    "M5",
+    "M6",
+    "M8"
+  ],
+  "candidate": [
+    "M1",
+    "M5",
+    "M6",
+    "M8"
+  ],
+  "budget": 4,
+  "cap": 2,
+  "k": 1
+}

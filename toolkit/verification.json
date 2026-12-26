@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "project_release": "R07.1",
+  "validation": {
+    "synthetic_instances": 160,
+    "radius_checks": 595,
+    "localized_inequalities": 14592,
+    "lag_solver_cases": 24,
+    "positive_synthetic_switches": 17,
+    "cross_language_generated": 160,
+    "cross_language_fixed": 3,
+    "offline_dom_checks": "passed"
+  },
+  "R07_paper_sha256": "8868dc39d19c52d1e3eed4b113a0183d3bd6801b757026b25613fb1e685423da",
+  "R07_paper_pages": 8,
+  "R07_results": "unchanged",
+  "raw_third_party_data_released": false,
+  "DOI": "not yet assigned"
+}

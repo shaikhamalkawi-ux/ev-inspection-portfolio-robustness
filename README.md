@@ -1,3 +1,11 @@
+# R07.1 — Localized Drift Portfolio Toolkit (1.0.0)
+
+[General-purpose calculator](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/local-drift.html) · [Python toolkit and synthetic examples](toolkit/README.md) · [R07 empirical benchmark](r07/README.md) · [Citation metadata](CITATION.cff)
+
+The tooling release extends the R07 sharp localized bound to arbitrary compatible asset portfolios; the original eight-page manuscript and empirical evidence remain unchanged. It contains the exact grouped dynamic program, optional risk-first conditional optimization, three synthetic cross-domain examples, client-side calculator, and auditable tests. Third-party raw records and private IDs are not redistributed.
+
+---
+
 # R04 active release
 
 [Direct directional-envelope optimization: chronological audit](R04/README.md) — new Caltech, JPL, SFU and Utrecht source analyses; conditional-envelope dominance is not realized performance dominance. [R04 explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/) · [R03 archived explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r03.html) · [R02 archived explorer](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r02.html).

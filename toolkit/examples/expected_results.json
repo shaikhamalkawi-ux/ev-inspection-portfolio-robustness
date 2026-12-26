@@ -1,0 +1,376 @@
+[
+  {
+    "case": "infrastructure_it",
+    "inputs": {
+      "description": "Synthetic IT infrastructure preventive maintenance priority scores (not security or patch instructions)",
+      "ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "groups": [
+        "A",
+        "A",
+        "A",
+        "B",
+        "B",
+        "B",
+        "C",
+        "C",
+        "D",
+        "D"
+      ],
+      "historical": [
+        10,
+        8,
+        3,
+        9,
+        4,
+        5,
+        7,
+        6,
+        8,
+        2
+      ],
+      "current": [
+        4,
+        11,
+        7,
+        2,
+        10,
+        8,
+        5,
+        9,
+        4,
+        12
+      ],
+      "anchor": [
+        "S1",
+        "S4",
+        "S7",
+        "S9"
+      ],
+      "candidate": [
+        "S2",
+        "S4",
+        "S7",
+        "S10"
+      ],
+      "budget": 4,
+      "cap": 1,
+      "k": 2
+    },
+    "result": {
+      "global_width": 1.1064425770308124,
+      "anchor_bound": 0.0,
+      "local_bound": 0.0,
+      "radius": 2,
+      "additions": 2,
+      "supports": [
+        {
+          "k": 0,
+          "bound": 0.0,
+          "witness": [
+            "S1",
+            "S4",
+            "S7",
+            "S9"
+          ]
+        },
+        {
+          "k": 1,
+          "bound": 0.0,
+          "witness": [
+            "S1",
+            "S4",
+            "S7",
+            "S9"
+          ]
+        },
+        {
+          "k": 2,
+          "bound": 0.0,
+          "witness": [
+            "S1",
+            "S4",
+            "S7",
+            "S9"
+          ]
+        },
+        {
+          "k": 3,
+          "bound": 0.0,
+          "witness": [
+            "S1",
+            "S4",
+            "S7",
+            "S9"
+          ]
+        },
+        {
+          "k": 4,
+          "bound": 0.0,
+          "witness": [
+            "S1",
+            "S4",
+            "S7",
+            "S9"
+          ]
+        }
+      ],
+      "historical_gain": -0.23529411764705888,
+      "observed_gain": 0.3571428571428572,
+      "realized_pair_drift": -0.5924369747899161,
+      "conditional_lower_bound": -0.23529411764705888,
+      "slack": 0.5924369747899161,
+      "certificate_kind": "retrospective_exact_conditional_not_forecast"
+    }
+  },
+  {
+    "case": "manufacturing",
+    "inputs": {
+      "description": "Synthetic production machinery maintenance priority scores (not field data)",
+      "ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "groups": [
+        "LineA",
+        "LineA",
+        "LineA",
+        "LineB",
+        "LineB",
+        "LineB",
+        "LineC",
+        "LineC",
+        "LineC"
+      ],
+      "historical": [
+        18,
+        12,
+        4,
+        16,
+        6,
+        3,
+        11,
+        8,
+        7
+      ],
+      "current": [
+        7,
+        16,
+        9,
+        15,
+        12,
+        4,
+        4,
+        13,
+        10
+      ],
+      "anchor": [
+        "M3",
+        "M5",
+        "M6",
+        "M8"
+      ],
+      "candidate": [
+        "M1",
+        "M5",
+        "M6",
+        "M8"
+      ],
+      "budget": 4,
+      "cap": 2,
+      "k": 1
+    },
+    "result": {
+      "global_width": 0.6729323308270676,
+      "anchor_bound": 0.6165413533834586,
+      "local_bound": 0.2998120300751879,
+      "radius": 1,
+      "additions": 1,
+      "supports": [
+        {
+          "k": 0,
+          "bound": 0.0,
+          "witness": [
+            "M3",
+            "M5",
+            "M6",
+            "M8"
+          ]
+        },
+        {
+          "k": 1,
+          "bound": 0.2998120300751879,
+          "witness": [
+            "M1",
+            "M3",
+            "M6",
+            "M8"
+          ]
+        },
+        {
+          "k": 2,
+          "bound": 0.513157894736842,
+          "witness": [
+            "M1",
+            "M3",
+            "M6",
+            "M7"
+          ]
+        },
+        {
+          "k": 3,
+          "bound": 0.6165413533834586,
+          "witness": [
+            "M1",
+            "M4",
+            "M6",
+            "M7"
+          ]
+        },
+        {
+          "k": 4,
+          "bound": 0.6165413533834586,
+          "witness": [
+            "M1",
+            "M4",
+            "M6",
+            "M7"
+          ]
+        }
+      ],
+      "historical_gain": 0.24561403508771923,
+      "observed_gain": -0.03571428571428581,
+      "realized_pair_drift": 0.28132832080200504,
+      "conditional_lower_bound": -0.05419799498746869,
+      "slack": 0.01848370927318288,
+      "certificate_kind": "retrospective_exact_conditional_not_forecast"
+    }
+  },
+  {
+    "case": "water",
+    "inputs": {
+      "description": "Synthetic water-network inspection priority scores (not field data)",
+      "ids": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V8"
+      ],
+      "groups": [
+        "North",
+        "North",
+        "East",
+        "East",
+        "South",
+        "South",
+        "West",
+        "West"
+      ],
+      "historical": [
+        14,
+        5,
+        10,
+        9,
+        12,
+        4,
+        6,
+        7
+      ],
+      "current": [
+        5,
+        12,
+        11,
+        7,
+        3,
+        14,
+        9,
+        8
+      ],
+      "anchor": [
+        "V2",
+        "V4",
+        "V6"
+      ],
+      "candidate": [
+        "V1",
+        "V4",
+        "V6"
+      ],
+      "budget": 3,
+      "cap": 1,
+      "k": 1
+    },
+    "result": {
+      "global_width": 1.0960960960960962,
+      "anchor_bound": 0.9587087087087087,
+      "local_bound": 0.5195195195195195,
+      "radius": 1,
+      "additions": 1,
+      "supports": [
+        {
+          "k": 0,
+          "bound": 0.0,
+          "witness": [
+            "V2",
+            "V4",
+            "V6"
+          ]
+        },
+        {
+          "k": 1,
+          "bound": 0.5195195195195195,
+          "witness": [
+            "V2",
+            "V4",
+            "V5"
+          ]
+        },
+        {
+          "k": 2,
+          "bound": 0.9587087087087087,
+          "witness": [
+            "V1",
+            "V4",
+            "V5"
+          ]
+        },
+        {
+          "k": 3,
+          "bound": 0.9587087087087087,
+          "witness": [
+            "V1",
+            "V4",
+            "V5"
+          ]
+        }
+      ],
+      "historical_gain": 0.25,
+      "observed_gain": -0.18918918918918914,
+      "realized_pair_drift": 0.43918918918918914,
+      "conditional_lower_bound": -0.26951951951951947,
+      "slack": 0.08033033033033032,
+      "certificate_kind": "retrospective_exact_conditional_not_forecast"
+    }
+  }
+]

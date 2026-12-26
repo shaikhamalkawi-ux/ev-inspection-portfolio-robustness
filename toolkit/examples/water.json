@@ -1,0 +1,56 @@
+{
+  "description": "Synthetic water-network inspection priority scores (not field data)",
+  "ids": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8"
+  ],
+  "groups": [
+    "North",
+    "North",
+    "East",
+    "East",
+    "South",
+    "South",
+    "West",
+    "West"
+  ],
+  "historical": [
+    14,
+    5,
+    10,
+    9,
+    12,
+    4,
+    6,
+    7
+  ],
+  "current": [
+    5,
+    12,
+    11,
+    7,
+    3,
+    14,
+    9,
+    8
+  ],
+  "anchor": [
+    "V2",
+    "V4",
+    "V6"
+  ],
+  "candidate": [
+    "V1",
+    "V4",
+    "V6"
+  ],
+  "budget": 3,
+  "cap": 1,
+  "k": 1
+}

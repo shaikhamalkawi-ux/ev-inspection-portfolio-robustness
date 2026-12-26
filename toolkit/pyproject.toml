@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "localized-drift"
+version = "1.0.0"
+description = "Exact reference-local paired drift bounds for partition-capped inspection portfolios"
+requires-python = ">=3.10"
+license = {text = "CC0-1.0"}
+authors = [{name = "Abdulhamid Alsbakhi"}, {name = "Ghassan Malkawi"}, {name = "Ahmed Elsayed"}, {name = "Henok Mamo"}, {name = "Tawfig Eltaif"}, {name = "Hasan Abu Hilal"}, {name = "Mazin Abuharaz"}]
+dependencies = []
+
+[project.optional-dependencies]
+certificate = ["numpy>=1.24", "scipy>=1.11"]
+
+[tool.setuptools.packages.find]
+include = ["localized_drift*"]
