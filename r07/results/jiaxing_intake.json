@@ -1,0 +1,32 @@
+{
+  "source_rows": 441077,
+  "valid_rows": 441077,
+  "interior_rows": 435119,
+  "posts": 92,
+  "locations": 13,
+  "weeks": 103,
+  "scope_counts": {
+    "core": 24322,
+    "extended": 44283,
+    "broad": 80573,
+    "legacy": 19976
+  },
+  "causes": {
+    "Charging ends normally": 200485,
+    "User stops charging": 154061,
+    "Other faults of the charging pile": 19800,
+    "DC Output Fault": 14662,
+    "Vehicle communications failure": 13674,
+    "Faulty charging connection": 8271,
+    "BMS failure": 8064,
+    "Failure of non-system control loop components and assemblies": 6869,
+    "Vehicle charging faults": 6266,
+    "Power conversion unit failure": 1640,
+    "DC switching device failure": 1048,
+    "System communications failure": 161,
+    "AC Input Failure": 98,
+    "Vehicle Stake Interaction Failure": 15,
+    "AC switching device failure": 5
+  },
+  "source_md5": "d2f43f19a3cfd5d364f97225e5f5d3ab"
+}

@@ -1,0 +1,5 @@
+{
+  "total_month_entries": 2264,
+  "full_week_entries": 2228,
+  "definition": "OutOfService after Available/Occupied/Reserved in immediately preceding 5-minute local slot; intra-month only; conflicts/unknown and gaps excluded"
+}

@@ -1,0 +1,7 @@
+{
+  "local_supports": 240,
+  "ordered_pair_inequalities": 8302,
+  "certified_optimizer": 60,
+  "epsilon_optimizer": 60,
+  "strict_improvement_instances": 60
+}

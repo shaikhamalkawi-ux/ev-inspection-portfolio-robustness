@@ -1,0 +1,125 @@
+{
+  "archive_scope": "2025 Jan-Dec, 12 files",
+  "source_rows": 1824051399,
+  "filtered_rows": 22546546,
+  "unique_slots": 22473866,
+  "duplicate_rows": 72680,
+  "conflicting_slots": 623,
+  "panel": 240,
+  "source_groups": 240,
+  "full_weeks": 51,
+  "known_full_week_slots": 18476703,
+  "occupied_full_week_slots": 1673683,
+  "outofservice_full_week_slots": 2212491,
+  "unknown_or_no_record_note": "missing and unknown not outages",
+  "monthly": [
+    {
+      "month": "2025-01",
+      "source_rows": 154893819,
+      "filtered_rows": 2097387,
+      "unique_slots": 2097387,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 240
+    },
+    {
+      "month": "2025-02",
+      "source_rows": 142335702,
+      "filtered_rows": 1915782,
+      "unique_slots": 1915782,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 240
+    },
+    {
+      "month": "2025-03",
+      "source_rows": 158133160,
+      "filtered_rows": 2077847,
+      "unique_slots": 2077847,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 236
+    },
+    {
+      "month": "2025-04",
+      "source_rows": 156340370,
+      "filtered_rows": 1992414,
+      "unique_slots": 1992414,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 232
+    },
+    {
+      "month": "2025-05",
+      "source_rows": 163146830,
+      "filtered_rows": 2002004,
+      "unique_slots": 2002004,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 230
+    },
+    {
+      "month": "2025-06",
+      "source_rows": 147105183,
+      "filtered_rows": 1923310,
+      "unique_slots": 1923310,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 226
+    },
+    {
+      "month": "2025-07",
+      "source_rows": 152404648,
+      "filtered_rows": 1992415,
+      "unique_slots": 1992415,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 224
+    },
+    {
+      "month": "2025-08",
+      "source_rows": 152224452,
+      "filtered_rows": 1921675,
+      "unique_slots": 1921675,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 223
+    },
+    {
+      "month": "2025-09",
+      "source_rows": 147941101,
+      "filtered_rows": 1792354,
+      "unique_slots": 1719674,
+      "duplicate_rows": 72680,
+      "conflicting_slots": 623,
+      "panel_evse_seen": 215
+    },
+    {
+      "month": "2025-10",
+      "source_rows": 149610028,
+      "filtered_rows": 1684697,
+      "unique_slots": 1684697,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 196
+    },
+    {
+      "month": "2025-11",
+      "source_rows": 144340855,
+      "filtered_rows": 1535805,
+      "unique_slots": 1535805,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 186
+    },
+    {
+      "month": "2025-12",
+      "source_rows": 155575251,
+      "filtered_rows": 1610856,
+      "unique_slots": 1610856,
+      "duplicate_rows": 0,
+      "conflicting_slots": 0,
+      "panel_evse_seen": 183
+    }
+  ]
+}
