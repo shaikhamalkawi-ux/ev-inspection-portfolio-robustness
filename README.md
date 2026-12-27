@@ -1,3 +1,9 @@
+# R09 — Historical-only Automatic Inspection Recommendation
+
+[Automatic inspection planner](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r09.html) · [Data, method and verification](r09/README.md). R08 stays available as an archived retrospective comparison.
+
+---
+
 # R08 — Practical Inspection Planner
 
 [Use the simplified application](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r08.html) · [Actual China and Swiss worked examples, templates, and tests](r08/README.md). R08 extracts two chronological examples from the unchanged R07 benchmark and adds direct spreadsheet import; no new forecast-performance claim or DOI.

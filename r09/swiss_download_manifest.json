@@ -1,0 +1,93 @@
+[
+  {
+    "name": "2025-01_charging.7z",
+    "size": 10618174,
+    "sha256": "6564482e151a55772c4473dca92cc3962a99ba7ccf6b3abb84353614917bf2d0",
+    "git_blob": "5995eabbf905c2827623df512d4677ab9960f504",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-01_charging.7z"
+  },
+  {
+    "name": "2025-02_charging.7z",
+    "size": 9644627,
+    "sha256": "92c603d6384472e57b7e2b743caa2a58cf42456ce0bd4aab6d94c4f6f3880ef3",
+    "git_blob": "0161eccd3c972a50a50f2b8db8d67147abfa528f",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-02_charging.7z"
+  },
+  {
+    "name": "2025-03_charging.7z",
+    "size": 10767054,
+    "sha256": "70405f3f1af604c7771794ea487a38cb031b9169978f9bca1fe9526942b6f212",
+    "git_blob": "a0f4e4693360120222d62dc110d4cd9525a8860b",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-03_charging.7z"
+  },
+  {
+    "name": "2025-04_charging.7z",
+    "size": 9764255,
+    "sha256": "c0375b1ab98dfece10bd47e3e5e0272bd9640b080fa6872c56c24fc5a36ee85a",
+    "git_blob": "4a50de180d024454ad23d08a8c7d5c722dec09bb",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-04_charging.7z"
+  },
+  {
+    "name": "2025-05_charging.7z",
+    "size": 10875328,
+    "sha256": "3b22edb6c185025fb7b7871abdc5313a42ec84efb975bb8a34bca718ca3e824e",
+    "git_blob": "4c35c779548304e2a747f4209ec5f135259a8e69",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-05_charging.7z"
+  },
+  {
+    "name": "2025-06_charging.7z",
+    "size": 10729325,
+    "sha256": "1c127a7180a41b81af1b2da2f1099594a5b34a0df66897d8dd7dcc8d7a157244",
+    "git_blob": "1b9402bc6b40310f16d22411d5e1105660e20807",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-06_charging.7z"
+  },
+  {
+    "name": "2025-07_charging.7z",
+    "size": 11156433,
+    "sha256": "4b2dc3a641a2126da46a225732e250a6cef8fc51202af06872bbc58c910fc124",
+    "git_blob": "2563db7b256825d3dda999e17af1b95751534b41",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-07_charging.7z"
+  },
+  {
+    "name": "2025-08_charging.7z",
+    "size": 12492665,
+    "sha256": "69bbb5de55f713566c8f6b427a8dab6e1aceef7df4ab9308e7999fa37d2abe64",
+    "git_blob": "ad0f6c405064adcafbfba3d2a0ce1179657fea5c",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-08_charging.7z"
+  },
+  {
+    "name": "2025-09_charging.7z",
+    "size": 11356735,
+    "sha256": "4a3a3651d7eab5ce29138eb84967bf426ade073f4f170bbd559481ef423bcad5",
+    "git_blob": "69217072afeb7421e353d43d12eaca0ff049ebd7",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-09_charging.7z"
+  },
+  {
+    "name": "2025-10_charging.7z",
+    "size": 9244560,
+    "sha256": "1a56bd3767607403dcc52fcd0ec6f26214a2d56b67e9df9ab81d36b664e9a396",
+    "git_blob": "d01e0773fda528cd1440a266ef5bf3fc37f03994",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-10_charging.7z"
+  },
+  {
+    "name": "2025-11_charging.7z",
+    "size": 9238782,
+    "sha256": "26bbeacbd5fd352d587b53452c3f486932d2283508185d1031462bb04b811c01",
+    "git_blob": "4a70205ac38e694c2ac37c03491594787cc429a0",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-11_charging.7z"
+  },
+  {
+    "name": "2025-12_charging.7z",
+    "size": 10215851,
+    "sha256": "4658ac2c9779e4d04ef0bff228f46c930b25cff75e907a710cef6c98d18c5860",
+    "git_blob": "32f2d38c4a95e5adb1c7a4a962b56ff75ac650d4",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Swiss-EVChg-Data_Parquet/2025-12_charging.7z"
+  },
+  {
+    "name": "evse_details_2025-01.csv",
+    "size": 3169322,
+    "sha256": "b54e45e25233d293cf524220820d38fe6b42c5d12f06db5d6363fc644b672990",
+    "git_blob": "fd9d11a7f51af045c2ec9099519b0ea31ec6358d",
+    "url": "https://raw.githubusercontent.com/rudolphsanta/SwEVUL_dataset/main/Infrastructure-Digest/monthly_evse_details/evse_details_2025-01.csv"
+  }
+]
