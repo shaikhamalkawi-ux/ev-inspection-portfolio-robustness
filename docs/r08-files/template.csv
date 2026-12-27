@@ -1,0 +1,6 @@
+asset,group,historical_risk,current_risk,anchor,candidate,historical_activity,current_activity,historical_activity2,current_activity2
+A01,North,12,8,1,0,15,13,20,18
+A02,North,7,16,0,1,14,17,18,22
+A03,South,9,11,1,1,19,20,25,26
+A04,South,3,4,0,0,8,7,11,10
+A05,West,2,5,0,0,6,9,11,12

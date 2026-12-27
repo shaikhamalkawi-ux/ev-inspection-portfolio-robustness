@@ -1,3 +1,9 @@
+# R08 — Practical Inspection Planner
+
+[Use the simplified application](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/r08.html) · [Actual China and Swiss worked examples, templates, and tests](r08/README.md). R08 extracts two chronological examples from the unchanged R07 benchmark and adds direct spreadsheet import; no new forecast-performance claim or DOI.
+
+---
+
 # R07.1 — Localized Drift Portfolio Toolkit (1.0.0)
 
 [General-purpose calculator](https://shaikhamalkawi-ux.github.io/ev-inspection-portfolio-robustness/local-drift.html) · [Python toolkit and synthetic examples](toolkit/README.md) · [R07 empirical benchmark](r07/README.md) · [Citation metadata](CITATION.cff)
@@ -42,3 +48,4 @@ This extends the published [Dubai NI-EA study](https://doi.org/10.3390/wevj17080
 The source data contain 259,415 Palo Alto records and 148,136 Boulder transactions (132,023 positive-energy records). Dubai uses inherited rank outputs, not demand. No raw session-level records republished. Training windows overlap; results are descriptive, not independent samples. No causal, demand-forecast, capacity, revenue, equity, or deployment claim. The new directional statistic gives an exact bound conditional on observed normalized scenario vectors and a common feasible set; a prospective drift budget must be justified separately.
 
 Original code: CC0. Data retain source terms. [Parent archive](https://doi.org/10.5281/zenodo.22713999). This is a draft, not an accepted paper or registered DOI; authorship requires approval.
+
